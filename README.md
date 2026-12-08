@@ -217,7 +217,7 @@ In future work, we can:
 ```text
 email-spam-nb-farzana-akter/
 │
-├── Email_Spam_Classifier.ipynb
+├── Email-spam-nb-farzana-akter
 ├── Project_Summary.pdf
 ├── README.md
 └── requirements.txt
